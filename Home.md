@@ -5,13 +5,13 @@ Git tem sido utilizado por todo mundo como ferramenta de apoio a desenvolvimento
 
 A rigor, o Git faz o versionamento de códigos, todavia, a forma com a qual é feita o difere das demais ferramentas de versionamento (VSC, VSS, Subversion, Bazaar etc). Conceitualmente, a grande maioria de sistemas com esse intuito enxerga os codigos como uma lista de mudanças no codigo original. Veja a figura abaixo:
 
-![git1](/uploads/2d76c7cf881dad235de8687a76710c1f/git1.png)
+![git1](https://github.com/thxmxx/GIT-Wiki/raw/master/imagens_wiki_git/git1.png)
 
 Note que na primeira versão existiam 3 arquivos (File A, File B e File C), na segunda versão os arquivos File A e File B sofreram alterações e seus deltas foram acrescidos na segunda versão. Ou seja, para se obter o arquivo File A na segunda versão, por exemplo, basta aplicar no arquivo File A da primeira versão o delta (∆1). Esse comportamento se repete em todas as versões, ou seja, só são inseridos deltas.
 
 A forma com que o Git enxerga os dados é diferente, ao contrário dos versionadores tradicionais, ele operar como um conjunto de snapshots (fotografias) de todo seu codigo, ou seja, a cada versão é como se o Git tirasse uma foto (instantâneo) de todos os seus arquivos e armazenasse uma referência para esse instantâneo. Obviamente por questão de eficiência, o Git não armazena os arquivos que não foram alterados, ele apenas cria um link para o arquivo identico que não foi alterado e já se encontra armazenado. Ou seja, Git enxerga os dados como uma sequência de snapshots.
 
-![git2](/uploads/c134652278838f91ea155c8750f0bbf4/git2.png)
+![git2](https://github.com/thxmxx/GIT-Wiki/raw/master/imagens_wiki_git/git2.png)
 
 ## Os Três Estados
 
@@ -25,7 +25,7 @@ O Git possui três estados principais nos quais seus arquivos podem residir: **c
 
 Vamos agora ver quais são as três sessões principais que o Git utiliza para operar: **Git directory**, **Working Directory** e **Staging area**, veja a figura abaixo:
 
-![git3](/uploads/de2ed4810306ec9a7a15d994e9d33dcf/git3.png)
+![git3](https://github.com/thxmxx/GIT-Wiki/raw/master/imagens_wiki_git/git3.png)
 
 ### Git Directory
 Git directory é onde o Git armazena os metadados bem como os arquivos do banco de dados do seu projeto. Essa é a parte mais importante do Git, é o que é copiado quando um repositório é clonado de um computador.
@@ -108,11 +108,11 @@ Este comando é usado dar início aos arquivos controladores de versão ou para 
 Utilizando o comando **git status -s** podemos rastrear o fluxo de alterações nos arquivos, veja a imagem abaixo:
 
 
-![git4](/uploads/277d3f90ef06954a65e2349f890baae1/git4.png)
+![git4](https://github.com/thxmxx/GIT-Wiki/raw/master/imagens_wiki_git/git4.png)
 
 Quando um arquivo é adicionado (tracked) ele aparece com a letra **A**, no nado esquerdo. Da mesma forma que quando ele é alterado, após ser adicionado, ele é marcado com a letra **M**, significando que no próximo commit essa modificação não será considerada, a menos que seja adicionada à **Stage area**, usando **git add file-name**. Quando aparece a letra **D** significa que o arquivo foi deletado. Os arquivos que não foram adicionados nenhuma vez são marcados com **??**. Essa é a saída do comando git status, para este caso:
 
-![git5](/uploads/bd95bc1a64880433de7a4c817ee961b1/git5.png)
+![git5](https://github.com/thxmxx/GIT-Wiki/raw/master/imagens_wiki_git/git5.png)
 
 ### Ignorando arquivos indesejados (.gitignore)
 
@@ -133,11 +133,11 @@ Veja um exemplo das saídas de cada comando (a primeira do comando **git diff** 
 
 **git diff**
 
-![git6](/uploads/1ac0f637316b44fea776008207ae8e26/git6.png)
+![git6](https://github.com/thxmxx/GIT-Wiki/raw/master/imagens_wiki_git/git6.png)
 
 **git diff --staged**
 
-![git7](/uploads/05404b9399a775fdc69f91dc9847e5d7/git7.png)
+![git7](https://github.com/thxmxx/GIT-Wiki/raw/master/imagens_wiki_git/git7.png)
 
 ### Comitando modificações (commit)
 `git commit -m “comentario do commit”`
@@ -242,7 +242,7 @@ Este Comando adiciona uma tag ao seu commit (muito usado para definir versões).
 
 Branches são ramificações de outros branches, usual quando se deseja trabalhar em uma nova funcionalidade (feature). O Branch, basicamente, é um clone do branch o originou. Dessa forma, você consegue desenvolver uma nova funcionalidade separadamente, o que tras grande facilidade para desenvolvimento distribuído. Veja a figura abaixo exemplificando o uso dos branches.
 
-![git8](/uploads/e489ba5c0ab450a05d2fc9e7d37275db/git8.png)
+![git8](https://github.com/thxmxx/GIT-Wiki/raw/master/imagens_wiki_git/git8.png)
 
 O comando abaixo cria um novo branch chamado **branch-name** (caso não exista) e faz o checkout para o mesmo. (lembre de substituir **branch-name** pelo nome do seu branch)
 
@@ -419,7 +419,7 @@ Para a parte resolver problemas de mesclagem veja o tutorial fornecido pela comu
 
 ## Workflow Básico
 
-![workflow](/uploads/8adf2b675e0c0bc42b8aa7293dce2c85/workflow.jpg)
+![workflow](https://github.com/thxmxx/GIT-Wiki/raw/master/imagens_wiki_git/workflow.jpg)
 
 Esse é o workflow básico que adotamos. Através desse diagrama é possível verificar, visualmente, como é feita a integração entre os branches e commits.
 
