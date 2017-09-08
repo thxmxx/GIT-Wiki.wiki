@@ -9,7 +9,7 @@ A rigor, o Git faz o versionamento de códigos, todavia, a forma com a qual é f
 
 Note que na primeira versão existiam 3 arquivos (File A, File B e File C), na segunda versão os arquivos File A e File B sofreram alterações e seus deltas foram acrescidos na segunda versão. Ou seja, para se obter o arquivo File A na segunda versão, por exemplo, basta aplicar no arquivo File A da primeira versão o delta (∆1). Esse comportamento se repete em todas as versões, ou seja, só são inseridos deltas.
 
-A forma com que o Git enxerga os dados é diferente, ao contrário dos versionadores tradicionais, ele operar como um conjunto de snapshots (fotografias) de todo seu codigo, ou seja, a cada versão é como se o Git tirasse uma foto (instantâneo) de todos os seus arquivos e armazenasse uma referência para esse instantâneo. Obviamente por questão de eficiência, o Git não armazena os arquivos que não foram alterados, ele apenas cria um link para o arquivo identico que não foi alterado e já se encontra armazenado. Ou seja, Git enxerga os dados como uma sequência de snapshots.
+A forma com que o Git enxerga os dados é diferente, ao contrário dos versionadores tradicionais, ele opera como um conjunto de snapshots (fotografias) de todo seu codigo, ou seja, a cada versão é como se o Git tirasse uma foto (instantâneo) de todos os seus arquivos e armazenasse uma referência para esse instantâneo. Obviamente por questão de eficiência, o Git não armazena os arquivos que não foram alterados, ele apenas cria um link para o arquivo identico que não foi alterado e já se encontra armazenado. Ou seja, Git enxerga os dados como uma sequência de snapshots.
 
 ![git2](https://github.com/thxmxx/GIT-Wiki/raw/master/imagens_wiki_git/git2.png)
 
@@ -392,7 +392,7 @@ A primeira coisa a ser feita é a criação dos branches fixos de desenvolviment
 
 `nano README.md`
 
-`git add READE.md`
+`git add README.md`
 
 `git commit -m “Create Readme file”`
 
